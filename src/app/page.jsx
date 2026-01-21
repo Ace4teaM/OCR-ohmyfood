@@ -1,11 +1,13 @@
 import Image from "next/image";
 import styles from "./page.module.css";
+import data from "../data/restaurants.json";
 import Steps from "@/components/Steps/Steps";
 import RestaurantCard from "@/components/RestaurantCard/RestaurantCard";
 
 
 
 export default function Home() {
+  console.log(data.restaurants);
   return (
     <>
       <div className={styles.location}>
@@ -27,10 +29,9 @@ export default function Home() {
         <div className={styles.restaurantsContent}>
           <h2>Restaurants</h2>
           <div className={styles.restaurantGrid}>
-            <RestaurantCard className={styles.restaurantGridItem}></RestaurantCard>
-            <RestaurantCard className={styles.restaurantGridItem}></RestaurantCard>
-            <RestaurantCard className={styles.restaurantGridItem}></RestaurantCard>
-            <RestaurantCard className={styles.restaurantGridItem}></RestaurantCard>
+            {data.restaurants.map((r)=>
+            <RestaurantCard key={r.slug} className={styles.restaurantGridItem} name={r.name} location={r.location} image={r.image} isNew={r.isNew}></RestaurantCard>
+            )}
           </div>
         </div>
       </section>

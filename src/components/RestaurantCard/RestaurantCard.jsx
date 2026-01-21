@@ -1,16 +1,13 @@
 'use client';
-import Image from "next/image";
 
-//import image from '/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg'
-
-export default function RestaurantCard({ className }) {
+export default function RestaurantCard({ className, name, location, image, isNew }) {
   return <div className={className}>
-    <img src="/images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg"></img>
+    <img src={image}></img>
     <div>
-        <h3>La palette du goût</h3>
-        <p>Brooklyn</p>
+        <h3>{name}</h3>
+        <p>{location}</p>
         <span className="icon like"></span>
     </div>
-    <span className="badge">Nouveau</span>
+    {isNew && <span className="badge">Nouveau</span>}
   </div>;
 }
