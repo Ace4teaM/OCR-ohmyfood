@@ -86,8 +86,64 @@
 .restaurantGrid {
   display: grid;
   gap: 2rem;
-  grid-template-columns: repeat(2, minmax(0, 490px));
+  grid-template-columns: repeat(2, minmax(0, 490px));/* 2 colonnes, min/max par colonne)*/
+  justify-content: space-around;
+}
+
+@media (max-width: 1024px) {
+  .restaurantGrid {
+    grid-template-columns: minmax(0, 490px);
+  }
+}
+
+@media (max-width: 768px) {
+  .restaurantGrid {
+    grid-template-columns: 1fr;
+    max-width: 490px;
+    margin: 0 auto;
+  }
+}
+
+.restaurantGridItem {
+  padding: 0px;
+  margin: 0px;
+  border-radius: 20px;
+  overflow: hidden; /* applique le border-radius à l'image */
+  background-color: white;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.restaurantGridItem > div{
+  flex-direction: column;
+  display: flex;
   justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  padding: 20px;
+  font-size: 14pt;
+}
+
+.restaurantGridItem h3{
+  font-weight: bold;
+}
+
+.restaurantGridItem > img{
+  width: 100%;
+  max-height: 180px;
+  height: auto; 
+  object-fit: cover; /* ou contain */
+}
+
+.restaurantGridItem > span{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.restaurantGridItem > div > span{
+  position: absolute;
+  right: 0px;
 }
 
 .footer {
@@ -118,20 +174,6 @@
 
 .footer a:hover {
   color: #9356DC;
-}
-
-@media (max-width: 1024px) {
-  .restaurantGrid {
-    grid-template-columns: minmax(0, 490px);
-  }
-}
-
-@media (max-width: 768px) {
-  .restaurantGrid {
-    grid-template-columns: 1fr;
-    max-width: 490px;
-    margin: 0 auto;
-  }
 }
 
 @media (min-width: 1024px) {

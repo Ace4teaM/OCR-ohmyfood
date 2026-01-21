@@ -304,6 +304,28 @@
   text-align: center;
 }
 
+.like {
+  width: 32px;
+  height: 32px;
+  background-image: url('/like.png');
+  background-position: -16px -10px; /* décalage pour choisir la sous-section */
+  background-repeat: no-repeat;
+}
+
+.like:hover {
+  background-position: -16px -100px; /* décalage pour choisir la sous-section */
+}
+
+
+.badge {
+  background-color: #99E2D0;
+  color: #008766;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 3px;
+  font-size: 16pt;
+}
+
 .text {
   margin: 0;
   font-weight: 500;
