@@ -310,9 +310,10 @@
   background-image: url('/like.png');
   background-position: -16px -10px; /* décalage pour choisir la sous-section */
   background-repeat: no-repeat;
+  cursor: pointer;
 }
 
-.like:hover {
+.liked {
   background-position: -16px -100px; /* décalage pour choisir la sous-section */
 }
 
