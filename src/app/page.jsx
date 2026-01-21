@@ -4,10 +4,8 @@ import data from "../data/restaurants.json";
 import Steps from "@/components/Steps/Steps";
 import RestaurantCard from "@/components/RestaurantCard/RestaurantCard";
 
-
-
 export default function Home() {
-  console.log(data.restaurants);
+
   return (
     <>
       <div className={styles.location}>
