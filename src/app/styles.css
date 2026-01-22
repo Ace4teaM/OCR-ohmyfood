@@ -297,6 +297,8 @@
 }
 
 .icon {
+  display: inline-block;
+  vertical-align: middle;
   margin-right: 1rem;
   font-size: 1.25rem;
   color: #7e7e7e;
@@ -347,3 +349,10 @@
     margin: 0 1rem;
   }
 } 
+
+.card {
+  background-color: #EEEEEE;
+  color: black;
+  border: none;
+  border-radius: 30px;
+}

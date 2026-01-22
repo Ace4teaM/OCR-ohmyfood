@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Roboto } from "next/font/google";
 import { Shrikhand } from "next/font/google";
 import "./globals.css";
 import "./styles.css";
@@ -21,6 +21,12 @@ const geistMono = Geist_Mono({
 const shrikhand = Shrikhand({
   weight: '400',
   variable: '--font-shrikhand',
+  subsets: ['latin'],
+});
+
+const roboto = Roboto({
+  weight: '400',
+  variable: '--font-roboto',
   subsets: ['latin'],
 });
 
