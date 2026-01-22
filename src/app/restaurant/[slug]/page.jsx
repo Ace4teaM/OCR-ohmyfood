@@ -1,15 +1,13 @@
 import data from "@/data/restaurants.json";
 import styles from "./page.module.css";
 import MenuItem from "@/components/MenuItem/MenuItem"
-
+import { notFound } from 'next/navigation'
+ 
 export default async function Page({params}) {
     const { slug } = await params
     const r = data["restaurants"].find(r => r.slug === slug) // retourne le premier élément trouvé ou undefined
     if(r === undefined)
-        return <h1>Restaurant introuvable</h1>
-
-    console.log(slug);
-    console.log(r);
+        notFound()
 
     const {name, menu, image} = r;
     
