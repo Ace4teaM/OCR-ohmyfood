@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link"
 import styles from "./page.module.css";
 import data from "../data/restaurants.json";
 import Steps from "@/components/Steps/Steps";
@@ -28,7 +29,9 @@ export default function Home() {
           <h2>Restaurants</h2>
           <div className={styles.restaurantGrid}>
             {data.restaurants.map((r)=>
-            <RestaurantCard key={r.slug} className={styles.restaurantGridItem} {...r}></RestaurantCard>
+            <Link href={`/restaurant/${r.slug}`}>
+            <RestaurantCard key={r.id} className={styles.restaurantGridItem} {...r}></RestaurantCard>
+            </Link>
             )}
           </div>
         </div>
